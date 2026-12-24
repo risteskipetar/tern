@@ -13,6 +13,12 @@ versions (`src/changelog.rs`).
 
 ## Unreleased
 
+### Changed
+
+#### omp & agent chats
+
+- Typing `/` later in an agent chat's message, or on a new line, suggests the agent's commands and skills; `@` suggests files on new lines too
+
 ## 1.0.4
 
 ### Added
