@@ -46,6 +46,7 @@ versions (`src/changelog.rs`).
 #### omp & agent chats
 
 - Code blocks in the Reader and Spine chat styles show their language as an icon in its GitHub color, and Copy and Run as icons that slide out on hover in Spine
+- Typing `/` later in an agent chat's message, or on a new line, suggests the agent's commands and skills; `@` suggests files on new lines too
 
 #### Tabs
 
