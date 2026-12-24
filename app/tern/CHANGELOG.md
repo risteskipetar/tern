@@ -26,6 +26,10 @@ versions (`src/changelog.rs`).
 
 - Pull a hidden picture-in-picture block inward from either screen edge and release to bring it back, or tap its edge tab as before
 
+#### omp & agent chats
+
+- **Skill chips**: skills you name in a Claude Code message show as chips, as in omp, and all of them load; the chat says when one didn't
+
 #### Plugins
 
 - Columns can sit side by side on a computer and stack on a phone showing the same block, with a `basis` such as `"60ch"` in a wrapping row

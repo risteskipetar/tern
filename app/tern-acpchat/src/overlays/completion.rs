@@ -234,6 +234,13 @@ impl Completion {
 		}
 	}
 
+	/// Closes the list until the draft is next looked at.
+	pub fn close(&mut self) {
+		self.rows.clear();
+		self.hint = None;
+		self.asked = None;
+	}
+
 	/// Hides the list until the text before the caret changes.
 	pub fn dismiss(&mut self) {
 		self.rows.clear();
